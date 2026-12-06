@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171714">
+<title>راهنمای ثبت درخواست | ARTA</title><meta name="description" content="راهنمای انتخاب ظروف و ثبت درخواست اجاره از مجموعه ARTA.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1b18;--paper:#fbf9f4;--gold:#a88b5d;--muted:#77736b;--line:#e7e0d4}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Vazirmatn,sans-serif}a{color:inherit;text-decoration:none}.top{height:4px;background:var(--gold)}header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--paper)}.logo{font:30px Georgia,serif;letter-spacing:12px;direction:ltr}.logo small{display:block;font:9px Vazirmatn;letter-spacing:3px;text-align:center;color:var(--gold);margin-top:5px}.nav{display:flex;gap:22px;font-size:13px}.hero{background:var(--ink);color:#fff;text-align:center;padding:65px 8%}.hero small{color:#c5a979;letter-spacing:3px}.hero h1{font-size:clamp(30px,5vw,46px);font-weight:300;margin:14px 0}.hero p{color:#d0cbc1;font-size:13px;line-height:2.4;max-width:680px;margin:auto}.wrap{max-width:920px;margin:55px auto 80px;padding:0 22px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step,.faq{background:#fff;border:1px solid var(--line);padding:22px}.num{color:var(--gold);font:26px Georgia}.step h2,.faq h2{font-size:16px;font-weight:500;margin:8px 0}.step p,.faq p{font-size:13px;color:var(--muted);line-height:2.2;margin:0}.section-title{font-size:22px;font-weight:400;margin:48px 0 18px}.faq-list{display:grid;gap:12px}.cta{margin-top:35px;padding:25px;background:#f0ece3;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.cta p{font-size:13px;line-height:2;margin:0}.btn{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;font-size:13px}footer{background:#11110f;color:#aaa69d;padding:25px 8%;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}@media(max-width:700px){header{padding:0 5%}.nav{gap:10px;font-size:11px}.steps{grid-template-columns:1fr}.wrap{margin:35px auto 55px}.hero{padding:50px 7%}.cta{align-items:flex-start;flex-direction:column}}
+
+.mobile-menu{display:none;position:relative;font-size:12px}.mobile-menu summary{list-style:none;cursor:pointer;border:1px solid var(--gold);padding:9px 12px;color:var(--ink)}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-menu nav{position:absolute;top:calc(100% + 9px);left:0;min-width:190px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px #0002;display:grid;z-index:40}.mobile-menu nav a{padding:12px 15px;border-bottom:1px solid var(--line)}.mobile-menu nav a:last-child{border:0}@media(max-width:760px){header>.nav{display:none!important}header>.contact,header>.contact-link{display:none!important}.mobile-menu{display:block}}
+
+/* Mobile navigation: fixed, right-aligned dropdown */
+@media(max-width:760px){
+  header{position:sticky;top:0;z-index:100;overflow:visible}
+  header .mobile-menu{display:block!important;order:-1;margin-right:0;margin-left:0;flex:0 0 auto;z-index:120}
+  header .mobile-menu summary{display:block;direction:rtl;white-space:nowrap;min-width:76px;text-align:center;border-radius:3px;user-select:none;-webkit-tap-highlight-color:transparent}
+  header .mobile-menu nav{position:absolute!important;top:calc(100% + 10px)!important;right:0!important;left:auto!important;width:min(270px,calc(100vw - 24px));min-width:0;max-height:calc(100vh - 100px);overflow-y:auto;display:none!important;grid-template-columns:1fr;background:#fbf9f4;border:1px solid #e7e0d4;box-shadow:0 14px 34px rgba(0,0,0,.18);z-index:130;text-align:right}
+  header .mobile-menu[open] nav{display:grid!important}
+  header .mobile-menu nav a{display:block;padding:13px 17px;text-align:right;line-height:1.6}
+  header .mobile-menu nav a:last-child{border-bottom:0}
+  header .menu-btn{display:block!important;order:-1;margin:0 0 0 8px;z-index:120}
+  header>.nav{display:none!important}
+}
+
+
+.mobile-menu-toggle{display:block;cursor:pointer;background:#fbf9f4;border:1px solid var(--gold);color:var(--ink);padding:10px 13px;font:13px inherit;direction:rtl;min-width:82px;position:relative;z-index:140;touch-action:manipulation}
+.mobile-menu nav{display:none!important}
+.mobile-menu.is-open nav{display:grid!important}
+@media(max-width:760px){header .mobile-menu{display:block!important;position:relative!important;order:-1!important;z-index:140!important}header .mobile-menu nav{position:absolute!important;top:calc(100% + 9px)!important;right:0!important;left:auto!important;width:min(270px,calc(100vw - 24px))!important;min-width:0!important;max-height:70vh;overflow-y:auto;background:#fbf9f4;display:none!important;grid-template-columns:1fr;z-index:150!important;box-shadow:0 14px 34px rgba(0,0,0,.2);border:1px solid #e7e0d4;text-align:right}header .mobile-menu.is-open nav{display:grid!important}header .mobile-menu nav a{display:block;padding:14px 17px;text-align:right}header .brand,header .logo{letter-spacing:12px!important}}
+</style></head>
+<body><div class="top"></div><header><a class="logo" href="index.html">ARTA<small>THE ART OF HOSTING</small></a><nav class="nav"><a href="index.html">خانه</a><a href="catalog.html">کاتالوگ</a><a href="tableware.html">ظروف کرایه</a><a href="events.html">تشریفات</a><a href="contact.html">تماس</a></nav><div class="mobile-menu"><button class="mobile-menu-toggle" type="button" aria-expanded="false">☰ <span>فهرست</span></button><nav aria-label="فهرست صفحات"><a href="index.html">خانه</a><a href="catalog.html">کاتالوگ ظروف</a><a href="tableware.html">ظروف کرایه</a><a href="events.html">تشریفات مجالس</a><a href="guide.html">راهنمای سفارش</a><a href="order.html">درخواست سفارش</a><a href="contact.html">تماس با ما</a></nav></div></header>
+<section class="hero"><small>HOW TO ORDER</small><h1>راهنمای ثبت درخواست</h1><p>از انتخاب اقلام تا هماهنگی نهایی، مسیر درخواست را ساده و روشن پیش ببرید.</p></section>
+<main class="wrap"><section class="steps">
+<article class="step"><div class="num">01</div><h2>انتخاب از کاتالوگ</h2><p>در کاتالوگ، گروه ظروف موردنظرتان را پیدا کنید و تعداد تقریبی هر مورد را به سبد درخواست اضافه کنید.</p></article>
+<article class="step"><div class="num">02</div><h2>تکمیل اطلاعات مراسم</h2><p>در صفحه درخواست، نام و شماره تماس را وارد کنید. تاریخ مراسم، تعداد مهمانان و توضیحات تکمیلی به برآورد دقیق‌تر کمک می‌کند.</p></article>
+<article class="step"><div class="num">03</div><h2>هماهنگی و تأیید</h2><p>متن درخواست را کپی، دانلود یا از طریق ابزار اشتراک‌گذاری گوشی ارسال کنید. موجودی، قیمت و شرایط نهایی باید جداگانه با مجموعه تأیید شود.</p></article>
+</section>
+<h2 class="section-title">پرسش‌های متداول</h2><section class="faq-list">
+<article class="faq"><h2>آیا ثبت درخواست به معنی رزرو قطعی است؟</h2><p>خیر. این نسخه سایت درخواست را آماده می‌کند و به‌صورت خودکار برای مجموعه نمی‌فرستد. رزرو فقط پس از ارتباط مستقیم و تأیید مجموعه قطعی می‌شود.</p></article>
+<article class="faq"><h2>قیمت و موجودی ظروف کجا نمایش داده می‌شود؟</h2><p>قیمت و موجودی واقعی هنوز در کاتالوگ ثبت نشده است؛ برای جلوگیری از اعلام اطلاعات نادرست، جزئیات پس از بررسی درخواست اعلام می‌شود.</p></article>
+<article class="faq"><h2>آیا می‌توانم تعداد اقلام را تغییر بدهم؟</h2><p>بله. در صفحه درخواست با دکمه‌های مثبت و منفی تعداد هر قلم را کم یا زیاد کنید و سپس متن جدید درخواست را بسازید.</p></article>
+<article class="faq"><h2>اطلاعات فرم کجا نگهداری می‌شود؟</h2><p>اطلاعات فرم و سبد در حافظه مرورگر همان دستگاه ذخیره می‌شود. با پاک‌کردن داده‌های مرورگر ممکن است این اطلاعات از بین برود.</p></article>
+</section><div class="cta"><p><strong>آماده انتخاب هستید؟</strong><br>کاتالوگ را ببینید و فهرست اولیه اقلامتان را بسازید.</p><a class="btn" href="catalog.html">رفتن به کاتالوگ</a></div></main>
+<footer><div style="font:24px Georgia;letter-spacing:6px;color:#eee">ARTA</div><div>هنر میزبانی، در جزئیات است.</div><div><a href="privacy.html">حریم خصوصی</a>　© ARTA 2026</div></footer><script>
+document.querySelectorAll('header .mobile-menu').forEach(menu=>{const btn=menu.querySelector('.mobile-menu-toggle');if(!btn)return;btn.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const open=menu.classList.toggle('is-open');btn.setAttribute('aria-expanded',String(open));});menu.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('is-open');btn.setAttribute('aria-expanded','false');}));document.addEventListener('click',e=>{if(!menu.contains(e.target)){menu.classList.remove('is-open');btn.setAttribute('aria-expanded','false');}});});
+</script></body></html>
